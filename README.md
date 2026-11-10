@@ -161,7 +161,7 @@
 <td valign="top" style="padding:14px"><a href="https://github.com/mukhtar-x/GrandDebatePortal"><img src="https://opengraph.githubassets.com/1/mukhtar-x/GrandDebatePortal" width="180" height="110" alt="GrandDebatePortal preview" /></a></td>
 <td valign="top" style="padding:14px"><p style="margin:0 0 8px;font-size:0.95em"><strong><a href="https://github.com/mukhtar-x/GrandDebatePortal">GrandDebatePortal</a> <a href="https://github.com/mukhtar-x/GrandDebatePortal" title="View project" aria-label="View project">&#8599;</a></strong></p><p style="margin:0">The Grand Debate &#x27;26 is a website and registration portal for The Literary Club (TLC), FAST-NUCES Karachi. It combines public event information, delegate registration and status lookup, document access, and an authenticated organiser dashboard. Operational status: Core website and portal functionality is implemented...</p></td>
 <td valign="top" style="padding:14px">Connects user experience, business logic, and data into usable systems.</td>
-<td valign="top" style="padding:14px"><code>TypeScript</code><br><br><kbd>2026-11-04</kbd></td>
+<td valign="top" style="padding:14px"><code>TypeScript</code><br><br><kbd>2026-11-10</kbd></td>
 </tr>
 <tr>
 <td valign="top" style="padding:14px"><a href="https://github.com/mukhtar-x/DevCollab"><img src="https://opengraph.githubassets.com/1/mukhtar-x/DevCollab" width="180" height="110" alt="DevCollab preview" /></a></td>
