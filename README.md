@@ -127,6 +127,12 @@
 </tr></thead>
 <tbody>
 <tr>
+<td valign="top" style="padding:14px"><a href="https://github.com/mukhtar-x/Computer_Networks_Project_2026"><img src="https://opengraph.githubassets.com/1/mukhtar-x/Computer_Networks_Project_2026" width="180" height="110" alt="Computer_Networks_Project_2026 preview" /></a></td>
+<td valign="top" style="padding:14px"><p style="margin:0 0 8px;font-size:0.95em"><strong><a href="https://github.com/mukhtar-x/Computer_Networks_Project_2026">Computer_Networks_Project_2026</a> <a href="https://github.com/mukhtar-x/Computer_Networks_Project_2026" title="View project" aria-label="View project">&#8599;</a></strong></p><p style="margin:0">This project builds an isolated Linux network to study Ethernet learning switches, VLAN access and trunk links, routing, link impairment, packet captures, and simple error-detection codes. It includes a user-space Python switch, a Linux bridge baseline, five repeatable experiments (E1–E5), unit and raw-frame tests,...</p></td>
+<td valign="top" style="padding:14px">Reduces repetitive work and improves operational consistency.</td>
+<td valign="top" style="padding:14px"><code>Shell</code><br><br><kbd>2026-11-24</kbd></td>
+</tr>
+<tr>
 <td valign="top" style="padding:14px"><a href="https://github.com/mukhtar-x/Cafe-POS-Electron"><img src="https://opengraph.githubassets.com/1/mukhtar-x/Cafe-POS-Electron" width="180" height="110" alt="Cafe-POS-Electron preview" /></a></td>
 <td valign="top" style="padding:14px"><p style="margin:0 0 8px;font-size:0.95em"><strong><a href="https://github.com/mukhtar-x/Cafe-POS-Electron">Cafe-POS-Electron</a> <a href="https://github.com/mukhtar-x/Cafe-POS-Electron" title="View project" aria-label="View project">&#8599;</a></strong></p><p style="margin:0">CAFE POS is a local-first desktop point-of-sale application for a single café terminal. It is built with Electron, React, TypeScript, Vite, and SQLite (better-sqlite3). The bundled café branding is Chai Fusion Café; the café name and receipt details can be changed in Settings. The renderer never opens SQLite directly....</p></td>
 <td valign="top" style="padding:14px">Reduces repetitive work and improves operational consistency.</td>
